@@ -11,7 +11,7 @@
     "react-dom": "^16.13.1",
     "react-leaflet": "^2.7.0",
     "react-papaparse": "^3.3.0",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "tailwindcss": "^1.4.6"
   },
   "scripts": {
